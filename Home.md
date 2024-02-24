@@ -1,0 +1,3 @@
+Welcome to the News wiki!
+
+위키 페이지 테스트용
